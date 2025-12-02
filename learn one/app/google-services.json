@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614865040756",
+    "project_id": "playersadda-9296d",
+    "storage_bucket": "playersadda-9296d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614865040756:android:b759c409633b5142e0e821",
+        "android_client_info": {
+          "package_name": "com.playersadda.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwRecdzLr1czIo-OgZLhLJNUxocd1bbUg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
